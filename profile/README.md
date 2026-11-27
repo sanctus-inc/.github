@@ -1,22 +1,16 @@
 ![Sanctus Logo](/images/logo.png)
 
-Open-Source projects created and maintained by Sanctus.
+Open-source tools from Sanctus.
 
-## Our Mission
+## Mission
 
-Sanctus is dedicated to contributing to the open-source community by developing innovative solutions that prioritize human-centric technology. Our mission is to empower people by providing modern, powerful, accessible, and ethically developed software tools. We strive to make a positive impact in the world of technology by fostering creativity, enhancing productivity, and promoting collaboration within a community-driven approach.
+Sanctus builds software that people can inspect, run and change on their own, without depending on us or on an AI model to understand it. Two principles decide what we publish and how:
 
-## Projects
+- **Inspectable.** A tool's decisions can be traced to reasons a person can read. Software built with AI assistance still has to make sense to a developer working without it.
+- **Under the operator's control.** The person running a tool chooses where their data goes and what it connects to, and no default, update or fallback widens that choice.
 
-### [Minerva](https://github.com/sanctus-inc/minerva)
-Minerva is an open-source suite of creative tools designed to empower independent artists, creators, and students with powerful software for their artistic and professional projects.
-
-## Get Involved
-
-We welcome contributions from the community! Please visit individual project pages for more information on how to contribute.
-
-**Explore featured projects**: Check out our [repositories](https://github.com/sanctus-inc?tab=repositories).
+A tool is released once it has done the job it was built for on real hardware. Each repository states its tests, its licence and its known limits.
 
 ## Contact
 
-- [Website](https://www.sanctus.ca)
+- [sanctus.ai](https://sanctus.ai)
